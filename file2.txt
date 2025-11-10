@@ -1,0 +1,3 @@
+Hello world
+This is my Linux project
+Custom diff tool test!!!
